@@ -1,6 +1,8 @@
 Buffs are called Enhancements. Debuffs are called Ailments.
 
-Following **Ailments** are planned for the game:
+Following **Ailments** and **Enhancements** are planned for the game:
+
+# Ailments
 
 **Ignited**: Deals Fire damage over time.
 
@@ -26,7 +28,7 @@ Following **Ailments** are planned for the game:
 
 **Asleep**: Unable to execute any action. Decreases Physical Defenses. Removes debuff when taking damage.
 
-Following **Enhancements** are planned for the game:
+# Enhancements
 
 **Enraged**: Increases Physical damage. Clears buffs after next attack. If caster suffers non-dot damage after casting enrage, grants another stack of the buff.
 
