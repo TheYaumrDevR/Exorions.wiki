@@ -1,5 +1,14 @@
 The game is planned to have following **Exorions** with the listed learnable Abilities. Exorions are the collectable monsters used in battle.
 
+# Exorions Stats and Passives
+
+Each Attack / Skill has a defined number of damage types
+Each Exorion has a determined range of resistances. They randomly roll in that range.
+
+Exorions have a shared passive skill tree.
+Each Exorion has one or two types (expertises). The expertises determine the passive skill tree starting area.
+Each level up the player can allocate a passive skill point on the Exorion's tree.
+
 # Exorion 1
 
 **Head Bash**: Direct Blunt Dmg
